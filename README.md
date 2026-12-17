@@ -1,6 +1,6 @@
-# Examen Virtual de Optación a Beca — Facultad de Ingeniería (UNIVALLE Bolivia)
+# Examen Tipo para optar a Beca de Ingeniería
 
-Aplicación web estática (HTML, CSS y JavaScript puro, sin dependencias externas) diseñada para evaluar postulantes a una **Beca Académica en cualquier carrera de Ingeniería de la Universidad Privada del Valle (UNIVALLE)**, con nivel y formato basados en los exámenes de ingreso de la FCyT – UMSS (SAGAA).
+Aplicación web estática (HTML, CSS y JavaScript puro, sin dependencias externas) diseñada como **Examen Tipo / Simulacro de práctica** para preparar postulantes a una **Beca en cualquier carrera de Ingeniería**, con nivel y formato basados en los exámenes de ingreso de la FCyT – UMSS (SAGAA).
 
 ## Características incluidas
 

@@ -176,7 +176,7 @@
         const pageNum = idx + 1;
         footerOps.push(`0.5 w ${rgb("#cbd5e1")} RG ${MARGIN_L} 36 m ${PAGE_W - MARGIN_R} 36 l S`);
         footerOps.push(
-          `BT /F1 8 Tf ${rgb("#64748b")} rg 1 0 0 1 ${MARGIN_L} 24 Tm ${pdfStr("Universidad Privada del Valle (UNIVALLE) — Examen de Optación a Beca · Facultad de Ingeniería")} Tj ET`
+          `BT /F1 8 Tf ${rgb("#64748b")} rg 1 0 0 1 ${MARGIN_L} 24 Tm ${pdfStr("Examen Tipo para optar a Beca de Ingeniería — Reporte de Práctica y Desarrollo")} Tj ET`
         );
         footerOps.push(
           `BT /F2 8 Tf ${rgb("#005477")} rg 1 0 0 1 ${(PAGE_W - MARGIN_R - 62).toFixed(2)} 24 Tm ${pdfStr(`Página ${pageNum} de ${totalPages}`)} Tj ET`
@@ -260,13 +260,13 @@
     doc.rectFill(0, PAGE_H - 96, PAGE_W, 96, "#003a54");
     doc.rectFill(0, PAGE_H - 102, PAGE_W, 6, "#8b1230");
 
-    doc.drawText("UNIVERSIDAD PRIVADA DEL VALLE (UNIVALLE) — BOLIVIA", MARGIN_L, PAGE_H - 34, {
+    doc.drawText("EVALUACIÓN DE PRÁCTICA — TODAS LAS CARRERAS DE INGENIERÍA", MARGIN_L, PAGE_H - 34, {
       font: "F2", size: 10, color: "#cbd5e1"
     });
-    doc.drawText("EXAMEN DE OPTACIÓN A BECA — FACULTAD DE INGENIERÍA", MARGIN_L, PAGE_H - 56, {
+    doc.drawText("EXAMEN TIPO PARA OPTAR A BECA DE INGENIERÍA", MARGIN_L, PAGE_H - 56, {
       font: "F2", size: 15.5, color: "#ffffff"
     });
-    doc.drawText("Reporte Oficial de Calificación y Desarrollo Completo de Respuestas", MARGIN_L, PAGE_H - 76, {
+    doc.drawText("Reporte de Calificación y Desarrollo Completo de Respuestas", MARGIN_L, PAGE_H - 76, {
       font: "F3", size: 10, color: "#e0f2fe"
     });
 
@@ -450,7 +450,7 @@
     const safeName = normalizeTextForWinAnsi(result.applicantName || "Postulante")
       .replace(/[^a-zA-Z0-9]+/g, "_")
       .replace(/^_|_$/g, "");
-    const filename = `Desarrollo_Examen_Beca_UNIVALLE_${safeName}.pdf`;
+    const filename = `Desarrollo_Examen_Tipo_Beca_Ingenieria_${safeName}.pdf`;
 
     const url = URL.createObjectURL(blob);
     const a = document.createElement("a");

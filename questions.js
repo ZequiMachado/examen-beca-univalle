@@ -14,10 +14,10 @@
  */
 
 window.EXAM_CONFIG = {
-  institution: "Universidad Privada del Valle (UNIVALLE)",
+  institution: "Examen Tipo — Preparación de Ingeniería",
   country: "Bolivia",
   faculty: "Facultad de Ingeniería (Todas las Carreras de Ingeniería)",
-  examTitle: "Examen Virtual de Optación a Beca Académica",
+  examTitle: "Examen Tipo para optar a Beca de Ingeniería",
   referenceSource: "Nivel y estructura basados en exámenes de ingreso FCyT - UMSS",
   defaultApplicantName: "Santiago Machado Lague",
   durationSeconds: 2 * 60 * 60, // 2 horas exactas (7200 segundos)
