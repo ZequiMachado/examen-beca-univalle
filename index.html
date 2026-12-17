@@ -1,0 +1,506 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Examen de Optación a Beca — Ingeniería | UNIVALLE Bolivia</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- ==================== PANTALLA 1: BIENVENIDA Y GMAIL ==================== -->
+  <main id="screen-login" class="screen active">
+    <div class="login-shell">
+      <section class="hero-panel">
+        <div class="brand-header">
+          <div class="univalle-crest" aria-hidden="true">
+            <svg viewBox="0 0 120 120" width="68" height="68" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="60" cy="60" r="56" fill="#FFFFFF" stroke="#8B1230" stroke-width="3"/>
+              <circle cx="60" cy="60" r="46" fill="none" stroke="#8B1230" stroke-width="1.2" stroke-dasharray="3 3"/>
+              <!-- Engranaje de Ingeniería -->
+              <path d="M60 28 L65 28 L66.8 34.2 A26 26 0 0 1 73 36.8 L78.6 33.4 L82.2 37 L78.8 42.6 A26 26 0 0 1 81.4 48.8 L87.6 50.6 L87.6 55.6 L81.4 57.4 A26 26 0 0 1 78.8 63.6 L82.2 69.2 L78.6 72.8 L73 69.4 A26 26 0 0 1 66.8 72 L65 78.2 L60 78.2 L58.2 72 A26 26 0 0 1 52 69.4 L46.4 72.8 L42.8 69.2 L46.2 63.6 A26 26 0 0 1 43.6 57.4 L37.4 55.6 L37.4 50.6 L43.6 48.8 A26 26 0 0 1 46.2 42.6 L42.8 37 L46.4 33.4 L52 36.8 A26 26 0 0 1 58.2 34.2 Z" fill="#8B1230" transform="translate(-2.5, 6.9)"/>
+              <circle cx="60" cy="60" r="16" fill="#FFFFFF"/>
+              <path d="M51 66 C51 54, 59 47, 68 47 C64 53, 62 59, 63 66 C59 67, 54 67, 51 66 Z" fill="#005477"/>
+              <text x="60" y="18" text-anchor="middle" font-size="7.2" font-weight="700" fill="#8B1230" font-family="Segoe UI, Arial, sans-serif">UNIVALLE</text>
+              <text x="60" y="109" text-anchor="middle" font-size="6.8" font-weight="700" fill="#005477" font-family="Segoe UI, Arial, sans-serif">BOLIVIA</text>
+            </svg>
+          </div>
+          <div>
+            <p class="institution-kicker">UNIVERSIDAD PRIVADA DEL VALLE • BOLIVIA</p>
+            <h1 class="institution-title">Facultad de Ingeniería</h1>
+          </div>
+        </div>
+
+        <div class="hero-badge">CONVOCATORIA DE BECA ACADÉMICA — TODAS LAS INGENIERÍAS</div>
+
+        <h2 class="hero-headline">
+          Examen Virtual para Optar por una Beca en <span>Ingeniería</span>
+        </h2>
+
+        <p class="hero-description">
+          Bienvenido a la plataforma oficial de evaluación virtual para optar a una <strong>Beca Académica en cualquier carrera de Ingeniería</strong> de la Universidad Privada del Valle (Civil, Industrial, Sistemas, Electromecánica, Electrónica, Biomédica, Aeronáutica, Mecatrónica, Petrolera y más).
+        </p>
+
+        <div class="exam-specs-grid">
+          <div class="spec-card">
+            <span class="spec-value">25</span>
+            <span class="spec-label">Preguntas de opción múltiple</span>
+          </div>
+          <div class="spec-card">
+            <span class="spec-value">2 Horas</span>
+            <span class="spec-label">Límite estricto de tiempo</span>
+          </div>
+          <div class="spec-card">
+            <span class="spec-value">100 pts</span>
+            <span class="spec-label">Escala de calificación (4 pts c/u)</span>
+          </div>
+          <div class="spec-card">
+            <span class="spec-value">PDF</span>
+            <span class="spec-label">Desarrollo paso a paso al finalizar</span>
+          </div>
+        </div>
+
+        <div class="subjects-summary">
+          <h3>Áreas evaluadas (Nivel Exámenes de Ingreso FCyT – UMSS)</h3>
+          <div class="subject-pills">
+            <span class="pill pill-algebra">Álgebra (5)</span>
+            <span class="pill pill-quimica">Química (4)</span>
+            <span class="pill pill-trigo">Trigonometría (4)</span>
+            <span class="pill pill-fisica">Física (5)</span>
+            <span class="pill pill-series">Series (3)</span>
+            <span class="pill pill-logica">Razonamiento Lógico (4)</span>
+          </div>
+        </div>
+
+        <div class="scholarship-footnote">
+          <span class="info-dot">i</span>
+          <p>
+            Evaluación válida para postulación a beca académica en <strong>cualquier carrera de la Facultad de Ingeniería</strong> de la Universidad Privada del Valle. Al concluir recibirás tu calificación inmediata y podrás descargar el desarrollo detallado en PDF.
+          </p>
+        </div>
+      </section>
+
+      <section class="auth-panel">
+        <div class="auth-card">
+          <div class="auth-top-accent"></div>
+          <div class="auth-body">
+            <div class="google-badge-row">
+              <span class="google-g" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="22" height="22">
+                  <path fill="#4285F4" d="M23.49 12.27c0-.79-.07-1.54-.2-2.27H12v4.3h6.44a5.5 5.5 0 0 1-2.39 3.61v3h3.87c2.26-2.08 3.57-5.15 3.57-8.64z"/>
+                  <path fill="#34A853" d="M12 24c3.24 0 5.95-1.07 7.93-2.91l-3.87-3c-1.07.72-2.45 1.14-4.06 1.14-3.12 0-5.77-2.11-6.72-4.95H1.29v3.1A12 12 0 0 0 12 24z"/>
+                  <path fill="#FBBC05" d="M5.28 14.28A7.2 7.2 0 0 1 4.9 12c0-.79.14-1.56.38-2.28v-3.1H1.29A12 12 0 0 0 0 12c0 1.94.46 3.77 1.29 5.38l3.99-3.1z"/>
+                  <path fill="#EA4335" d="M12 4.77c1.76 0 3.34.61 4.58 1.8l3.44-3.44C17.95 1.19 15.24 0 12 0 7.31 0 3.25 2.69 1.29 6.62l3.99 3.1c.95-2.84 3.6-4.95 6.72-4.95z"/>
+                </svg>
+              </span>
+              <span>Identificación del Postulante</span>
+            </div>
+
+            <h3>Ingresa con tu cuenta Gmail</h3>
+            <p class="auth-subtext">
+              Para validar tu identidad y habilitar el enlace personalizado de tu evaluación, introduce tu cuenta de correo <strong>@gmail.com</strong>.
+            </p>
+
+            <form id="login-form" novalidate>
+              <div class="form-group">
+                <label for="gmail-input">Cuenta de Gmail del postulante</label>
+                <input
+                  type="email"
+                  id="gmail-input"
+                  name="gmail"
+                  placeholder="ejemplo.postulante@gmail.com"
+                  autocomplete="email"
+                  required
+                />
+                <p id="gmail-error" class="field-error" role="alert"></p>
+              </div>
+
+              <div class="form-group">
+                <label for="career-select">Carrera de Ingeniería de preferencia <span class="opt-tag">(Opcional)</span></label>
+                <select id="career-select" name="career">
+                  <option value="Facultad de Ingeniería (Cualquier Ingeniería)">Todas las Ingenierías / Por definir</option>
+                </select>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-full">
+                <span>Continuar con cuenta Gmail</span>
+                <span class="btn-arrow">&rarr;</span>
+              </button>
+            </form>
+
+            <div class="auth-security-note">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+              </svg>
+              <span>Esta evaluación cuenta con verificación de cámara, micrófono y monitoreo de pestaña activa.</span>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <!-- ==================== PANTALLA 2: BIENVENIDA PERSONALIZADA Y SEGURIDAD ==================== -->
+  <section id="screen-security" class="screen">
+    <div class="security-container">
+      <header class="security-top-banner">
+        <div class="banner-left">
+          <div class="mini-crest">UNIVALLE</div>
+          <div>
+            <p class="banner-kicker">EXAMEN DE OPTACIÓN A BECA — FACULTAD DE INGENIERÍA</p>
+            <h1 id="welcome-applicant-title" class="welcome-greeting">¡Bienvenido: Santiago Machado Lague!</h1>
+            <div class="applicant-meta-row">
+              <span id="applicant-gmail-pill" class="meta-pill"></span>
+              <span id="applicant-career-pill" class="meta-pill meta-pill-teal"></span>
+            </div>
+          </div>
+        </div>
+        <button id="btn-back-login" type="button" class="btn btn-ghost-light">Cambiar correo</button>
+      </header>
+
+      <div class="security-alert-banner" role="alert">
+        <div class="alert-icon">!</div>
+        <div>
+          <h2>PROTOCOLO OBLIGATORIO DE SEGURIDAD Y SUPERVISIÓN</h2>
+          <p>
+            Antes de iniciar tu examen para optar a la beca de Ingeniería de la Universidad Privada del Valle, debes completar todas las verificaciones de seguridad.
+            <strong>«No salgas de esta pestaña, ni coloques pantallas adicionales o serás descalificado»</strong>.
+          </p>
+        </div>
+      </div>
+
+      <div class="security-grid">
+        <!-- Paso 1: Cámara -->
+        <div id="check-camera-card" class="security-card">
+          <div class="sec-card-header">
+            <div class="sec-icon sec-icon-cam">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M23 7l-7 5 7 5V7z"/><rect x="1" y="5" width="15" height="14" rx="2" ry="2"/>
+              </svg>
+            </div>
+            <div>
+              <span class="step-tag">VERIFICACIÓN 1</span>
+              <h3>Habilita tu cámara</h3>
+            </div>
+            <span id="camera-status-badge" class="status-badge status-pending">Pendiente</span>
+          </div>
+          <p class="sec-desc">
+            Tu cámara debe permanecer activa durante las 2 horas del examen para validar tu identidad frente a la pantalla.
+          </p>
+          <div class="camera-preview-box">
+            <video id="setup-video" autoplay playsinline muted></video>
+            <div id="camera-placeholder" class="media-placeholder">
+              Vista previa de cámara desactivada
+            </div>
+          </div>
+          <button id="btn-enable-camera" type="button" class="btn btn-secondary btn-full">
+            Habilitar cámara ahora
+          </button>
+          <p id="camera-error" class="field-error"></p>
+        </div>
+
+        <!-- Paso 2: Micrófono -->
+        <div id="check-mic-card" class="security-card">
+          <div class="sec-card-header">
+            <div class="sec-icon sec-icon-mic">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z"/>
+                <path d="M19 10v2a7 7 0 0 1-14 0v-2"/>
+                <line x1="12" y1="19" x2="12" y2="23"/>
+                <line x1="8" y1="23" x2="16" y2="23"/>
+              </svg>
+            </div>
+            <div>
+              <span class="step-tag">VERIFICACIÓN 2</span>
+              <h3>Habilita tu micrófono</h3>
+            </div>
+            <span id="mic-status-badge" class="status-badge status-pending">Pendiente</span>
+          </div>
+          <p class="sec-desc">
+            El micrófono permanecerá habilitado para garantizar un entorno libre de asistencia externa durante la prueba.
+          </p>
+          <div class="mic-meter-box">
+            <div class="mic-meter-label">Nivel de entrada de audio</div>
+            <div class="mic-bars" id="mic-bars" aria-hidden="true">
+              <span></span><span></span><span></span><span></span><span></span>
+              <span></span><span></span><span></span><span></span><span></span>
+              <span></span><span></span>
+            </div>
+            <div id="mic-hint" class="mic-hint">Haz clic abajo para autorizar el micrófono</div>
+          </div>
+          <button id="btn-enable-mic" type="button" class="btn btn-secondary btn-full">
+            Habilitar micrófono ahora
+          </button>
+          <p id="mic-error" class="field-error"></p>
+        </div>
+
+        <!-- Paso 3: Control de Pestaña y Pantallas -->
+        <div id="check-rules-card" class="security-card security-card-wide">
+          <div class="sec-card-header">
+            <div class="sec-icon sec-icon-shield">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                <line x1="12" y1="8" x2="12" y2="12"/>
+                <line x1="12" y1="16" x2="12.01" y2="16"/>
+              </svg>
+            </div>
+            <div>
+              <span class="step-tag">VERIFICACIÓN 3 — REGLAS ANTIFRAUDE</span>
+              <h3>No salgas de esta pestaña, ni coloques pantallas adicionales o serás descalificado</h3>
+            </div>
+            <span id="screen-status-badge" class="status-badge status-ok">Pantalla verificada</span>
+          </div>
+
+          <ul class="rules-list">
+            <li><strong>Pestaña única:</strong> Cambiar de pestaña, minimizar la ventana o abrir otra aplicación registrará una advertencia de seguridad. Al acumular <strong>3 advertencias</strong>, el sistema te descalificará automáticamente.</li>
+            <li><strong>Sin pantallas adicionales:</strong> Desconecta monitores secundarios o proyectores antes de iniciar. El sistema monitorea pantallas extendidas.</li>
+            <li><strong>Tiempo límite:</strong> Dispones de <strong>2 horas (120 minutos)</strong> continuas para responder las 25 preguntas. Al concluir el tiempo, tus respuestas se enviarán automáticamente.</li>
+            <li><strong>Integridad académica:</strong> Se deshabilita el copiado de enunciados y el menú contextual durante la evaluación.</li>
+          </ul>
+
+          <div id="multiscreen-warning" class="inline-warning hidden">
+            <strong>Atención:</strong> Se detectó más de una pantalla conectada en tu navegador. Por favor desconecta pantallas adicionales antes de rendir el examen oficial.
+          </div>
+
+          <label class="agreement-checkbox">
+            <input type="checkbox" id="accept-rules-checkbox" />
+            <span>Confirmo que soy <strong><span id="agreement-name">Santiago Machado Lague</span></strong>, acepto mantener activa mi cámara y micrófono, y entiendo que <strong>no debo salir de esta pestaña ni colocar pantallas adicionales o seré descalificado</strong>.</span>
+          </label>
+        </div>
+      </div>
+
+      <div class="security-footer">
+        <div id="simulation-fallback" class="sim-fallback hidden">
+          <span>¿Tu equipo de prueba no cuenta con cámara o micrófono disponible?</span>
+          <button id="btn-enable-sim-mode" type="button" class="btn-link">
+            Activar modo de prueba técnica (simular verificación)
+          </button>
+        </div>
+
+        <button id="btn-start-exam" type="button" class="btn btn-primary btn-lg" disabled>
+          <span>Iniciar Examen de Beca (02:00:00)</span>
+          <span class="btn-arrow">&rarr;</span>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== PANTALLA 3: EXAMEN EN CURSO ==================== -->
+  <section id="screen-exam" class="screen">
+    <header class="exam-topbar">
+      <div class="topbar-brand">
+        <div class="topbar-crest">UNIVALLE</div>
+        <div>
+          <div class="topbar-title">Examen de Beca — Facultad de Ingeniería</div>
+          <div id="exam-candidate-label" class="topbar-subtitle">Santiago Machado Lague</div>
+        </div>
+      </div>
+
+      <div class="topbar-proctoring">
+        <div class="pip-monitor">
+          <video id="exam-video" autoplay playsinline muted></video>
+          <div id="exam-video-sim" class="pip-sim hidden">SIM</div>
+          <span class="rec-dot" title="Monitoreo activo"></span>
+        </div>
+        <div class="proctor-pills">
+          <span id="hud-cam-pill" class="hud-pill hud-ok">CAM ON</span>
+          <span id="hud-mic-pill" class="hud-pill hud-ok">MIC ON</span>
+          <span id="hud-strikes-pill" class="hud-pill hud-ok">Alertas: 0/3</span>
+        </div>
+      </div>
+
+      <div class="topbar-timer-group">
+        <div id="timer-box" class="timer-box" aria-live="polite">
+          <span class="timer-label">TIEMPO RESTANTE</span>
+          <span id="timer-display" class="timer-value">02:00:00</span>
+        </div>
+        <button id="btn-open-finish" type="button" class="btn btn-finish">Finalizar Examen</button>
+      </div>
+    </header>
+
+    <div class="exam-workspace">
+      <!-- Área principal de pregunta -->
+      <div class="question-stage">
+        <div class="question-card no-select">
+          <div class="question-meta-bar">
+            <div class="q-badges">
+              <span id="q-category-badge" class="category-badge">Álgebra</span>
+              <span id="q-topic-label" class="topic-label">Ecuaciones Exponenciales</span>
+            </div>
+            <div class="q-right-meta">
+              <span id="q-counter-label" class="q-counter">Pregunta 1 de 25</span>
+              <span class="q-points">4 pts</span>
+              <button id="btn-flag-question" type="button" class="btn-flag" title="Marcar pregunta para revisar después">
+                &#9873; Revisar luego
+              </button>
+            </div>
+          </div>
+
+          <div id="q-stem" class="question-stem"></div>
+
+          <div id="q-options" class="options-list" role="radiogroup" aria-label="Opciones de respuesta"></div>
+
+          <div class="question-actions-bar">
+            <button id="btn-prev" type="button" class="btn btn-outline">&larr; Anterior</button>
+            <button id="btn-clear-choice" type="button" class="btn btn-ghost">Limpiar selección</button>
+            <button id="btn-next" type="button" class="btn btn-primary">Siguiente &rarr;</button>
+          </div>
+        </div>
+
+        <div class="exam-proctor-reminder">
+          <strong>Recordatorio de seguridad:</strong> No salgas de esta pestaña ni conectes pantallas adicionales. Toda salida de foco queda registrada en tu expediente de evaluación.
+        </div>
+      </div>
+
+      <!-- Panel lateral: Navegador y Estado -->
+      <aside class="exam-sidebar">
+        <div class="sidebar-card">
+          <div class="sidebar-header">
+            <h3>Progreso del Examen</h3>
+            <span id="progress-text" class="progress-text">0 / 25</span>
+          </div>
+          <div class="progress-track">
+            <div id="progress-fill" class="progress-fill" style="width: 0%"></div>
+          </div>
+
+          <div id="question-nav-grid" class="nav-grid"></div>
+
+          <div class="nav-legend">
+            <span><i class="dot dot-current"></i> Actual</span>
+            <span><i class="dot dot-answered"></i> Respondida</span>
+            <span><i class="dot dot-flagged"></i> Revisar</span>
+            <span><i class="dot dot-empty"></i> Pendiente</span>
+          </div>
+        </div>
+
+        <div class="sidebar-card sidebar-security-card">
+          <h3>Monitor de Seguridad</h3>
+          <ul class="monitor-list">
+            <li><span>Cámara web</span><strong id="mon-cam" class="text-ok">Activa</strong></li>
+            <li><span>Micrófono</span><strong id="mon-mic" class="text-ok">Activo</strong></li>
+            <li><span>Pestaña actual</span><strong id="mon-tab" class="text-ok">Enfocada</strong></li>
+            <li><span>Pantallas extra</span><strong id="mon-screen" class="text-ok">No detectadas</strong></li>
+            <li><span>Infracciones</span><strong id="mon-strikes" class="text-ok">0 / 3</strong></li>
+          </ul>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <!-- ==================== PANTALLA 4: RESULTADOS Y DESCARGA PDF ==================== -->
+  <section id="screen-results" class="screen">
+    <div class="results-container">
+      <div id="disqualified-banner" class="disqualified-banner hidden">
+        <h2>EXAMEN ANULADO — DESCALIFICACIÓN POR SEGURIDAD</h2>
+        <p id="disqualified-reason">
+          Se excedió el límite de salidas de pestaña / pantallas adicionales permitido por el reglamento de la evaluación.
+        </p>
+      </div>
+
+      <header class="results-hero">
+        <div class="results-identity">
+          <p class="banner-kicker">UNIVERSIDAD PRIVADA DEL VALLE • FACULTAD DE INGENIERÍA</p>
+          <h1>Resultados del Examen de Optación a Beca</h1>
+          <div class="results-meta-grid">
+            <div><span>Postulante:</span> <strong id="res-name">Santiago Machado Lague</strong></div>
+            <div><span>Cuenta Gmail:</span> <strong id="res-gmail"></strong></div>
+            <div><span>Carrera de interés:</span> <strong id="res-career"></strong></div>
+            <div><span>Tiempo empleado:</span> <strong id="res-time"></strong></div>
+            <div><span>Fecha de evaluación:</span> <strong id="res-date"></strong></div>
+            <div><span>Estado de seguridad:</span> <strong id="res-security"></strong></div>
+          </div>
+          <div id="res-band-badge" class="scholarship-band-badge"></div>
+        </div>
+
+        <div class="score-showcase">
+          <div class="score-ring" id="score-ring">
+            <div class="score-ring-inner">
+              <span id="res-score-value" class="score-big">0</span>
+              <span class="score-denom">/ 100 pts</span>
+            </div>
+          </div>
+          <div class="score-mini-stats">
+            <div class="mini-stat stat-ok"><strong id="res-correct">0</strong><span>Correctas</span></div>
+            <div class="mini-stat stat-bad"><strong id="res-wrong">0</strong><span>Incorrectas</span></div>
+            <div class="mini-stat stat-blank"><strong id="res-blank">0</strong><span>Sin responder</span></div>
+          </div>
+        </div>
+      </header>
+
+      <!-- Barra de descarga PDF prominente -->
+      <div class="pdf-cta-bar">
+        <div class="pdf-cta-copy">
+          <h2>Desarrollo Completo de Respuestas en PDF</h2>
+          <p>Descarga el documento oficial con tu calificación, desglose por materia y el desarrollo matemático/científico paso a paso de las 25 preguntas.</p>
+        </div>
+        <div class="pdf-cta-actions">
+          <button id="btn-download-pdf" type="button" class="btn btn-primary btn-lg">
+            &#128196; Descargar Desarrollo en PDF
+          </button>
+          <button id="btn-print-report" type="button" class="btn btn-outline">
+            Imprimir reporte
+          </button>
+        </div>
+      </div>
+
+      <!-- Desglose por área -->
+      <section class="breakdown-card">
+        <h2>Desempeño por Área Temática</h2>
+        <div id="category-breakdown" class="breakdown-grid"></div>
+      </section>
+
+      <!-- Revisión interactiva del solucionario en pantalla -->
+      <section class="solutions-card">
+        <div class="solutions-header">
+          <div>
+            <h2>Revisión Detallada y Desarrollo de Cada Pregunta</h2>
+            <p>Compara tu respuesta con la solución paso a paso de cada ejercicio.</p>
+          </div>
+          <div class="solution-filters">
+            <button type="button" class="filter-btn active" data-filter="all">Todas (25)</button>
+            <button type="button" class="filter-btn" data-filter="wrong">Incorrectas / Sin responder</button>
+            <button type="button" class="filter-btn" data-filter="correct">Correctas</button>
+          </div>
+        </div>
+        <div id="solutions-list" class="solutions-list"></div>
+      </section>
+
+      <div class="results-footer-actions">
+        <button id="btn-restart-demo" type="button" class="btn btn-outline">
+          Realizar una nueva prueba desde el inicio
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== MODAL: CONFIRMAR FINALIZACIÓN ==================== -->
+  <div id="modal-finish" class="modal-overlay hidden" role="dialog" aria-modal="true" aria-labelledby="modal-finish-title">
+    <div class="modal-card">
+      <h3 id="modal-finish-title">¿Deseas finalizar y entregar el examen?</h3>
+      <p id="modal-finish-summary"></p>
+      <div class="modal-actions">
+        <button id="btn-cancel-finish" type="button" class="btn btn-outline">Volver al examen</button>
+        <button id="btn-confirm-finish" type="button" class="btn btn-primary">Sí, entregar examen</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== MODAL: ALERTA DE SEGURIDAD (SALIDA DE PESTAÑA / PANTALLA) ==================== -->
+  <div id="modal-security-warning" class="modal-overlay hidden" role="alertdialog" aria-modal="true" aria-labelledby="sec-warn-title">
+    <div class="modal-card modal-danger">
+      <div class="danger-badge">ALERTA DE SEGURIDAD</div>
+      <h3 id="sec-warn-title">¡Se detectó una infracción de supervisión!</h3>
+      <p id="sec-warn-message"></p>
+      <div id="sec-warn-counter" class="warn-counter"></div>
+      <div class="modal-actions">
+        <button id="btn-ack-warning" type="button" class="btn btn-danger">
+          Entendido, volver al examen
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <script src="questions.js"></script>
+  <script src="pdf-generator.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
